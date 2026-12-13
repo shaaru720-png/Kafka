@@ -12,7 +12,12 @@ A production-oriented Python simulator that generates realistic credit card tran
 - Handles keyboard interrupts and graceful shutdown
 
 ## Installation
+**##method1:** 
+simply go to search - show and run commands
+and select Python: create environment
+run it
 
+**##method1:**
 ### 1. Create a virtual environment
 
 ```bash
