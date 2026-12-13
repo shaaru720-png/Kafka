@@ -17,7 +17,7 @@ simply go to search - show and run commands
 and select Python: create environment
 run it
 
-**##method1:**
+**##method2:**
 ### 1. Create a virtual environment
 
 ```bash
